@@ -5,7 +5,7 @@
 <br>
 사이트 : https://haesol00.github.io/ikbolCalculator/ <br>
 현재 버전 : **3.1.3** <br>
-버프•너프 기준 : **2083시즌** <br>
+버프·너프 기준 : **2084시즌** <br>
 <br>
 스탯 계산기 v2.0 [바로가기](https://s-ea.tistory.com/m/entry/%EA%B0%80%EC%83%81%EC%95%BC%EA%B5%AC%EB%A6%AC%EA%B7%B8-IKBOL-%EC%8A%A4%ED%83%AF%EA%B3%84%EC%82%B0%EA%B8%B0-ver-2)<br>
 <br>
